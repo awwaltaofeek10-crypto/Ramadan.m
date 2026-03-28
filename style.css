@@ -1,0 +1,450 @@
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Cairo', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(180deg, #f7fafd 0%, #f2f6fc 100%);
+    color: #333;
+    line-height: 1.6;
+}
+
+.container {
+    width: min(1200px, 100% - 2rem);
+    margin-inline: auto;
+}
+
+
+
+
+
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background: linear-gradient(135deg, #0d3b66 0%, #1a5c3a 100%); /* night sky fading into Ramadan green */
+    position: relative;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+
+
+.logo-link {
+    text-decoration: none;
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: #fff;
+    transition: 0.3s;
+}
+
+.logo-link:hover {
+    color: #ffd700;
+}
+.logo{
+   height: 100px;
+   border-radius: 50px;
+   width: 100px;
+}
+
+
+.menu {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #fff;
+    font-size: 1rem;
+    transition: 0.3s;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+}
+
+.menu a:hover {
+    background-color: rgba(255, 215, 0, 0.2);
+    color: #ffd700;
+}
+
+
+header {
+    height: 70vh;
+    background: linear-gradient(135deg, #0d3b66 0%, #1a5c3a 100%); /* deeper, night‑sky tone */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 2rem;
+    position: relative;
+}
+
+header .moon {
+    position: absolute;
+    top: 1rem;
+    right: 1.5rem;
+    font-size: 4rem;
+    color: #ffd700;
+    opacity: 0.8;
+}
+
+header h1 {
+    font-size: 3.5rem;
+    margin-bottom: 1rem;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+header p {
+    font-size: 1.5rem;
+    margin-bottom: 2rem;
+    opacity: 0.95;
+}
+
+.cta-button {
+    padding: 1rem 2.5rem;
+    font-size: 1.1rem;
+    background-color: #ffd700;
+    color: #1a5c3a;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+    box-shadow: 0 4px 15px rgba(255, 215, 0, 0.3);
+}
+
+.cta-button:hover {
+    background-color: #ffed4e;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(255, 215, 0, 0.4);
+}
+
+
+section#products {
+    padding: 4rem 2rem;
+    background-color: #f9f9f9;
+    text-align: center;
+}
+
+section#products h2 {
+    font-size: 2.5rem;
+    margin-bottom: 3rem;
+    color: #1a5c3a;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(260px, 1fr));
+    gap: 2rem;
+    margin: 0 auto;
+    padding: 1.5rem 0;
+    min-height: 0;
+}
+
+.card {
+    background: rgba(255,255,255,0.95);
+    border: 1px solid #ffd700;
+    border-radius: 10px;
+    padding: 2rem;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+    text-align: center;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 25px rgba(26, 92, 58, 0.2);
+}
+
+.card-image {
+    font-size: 4rem;
+    margin-bottom: 1rem;
+}
+
+.card h3 {
+    color: #1a5c3a;
+    margin-bottom: 0.5rem;
+    font-size: 1.5rem;
+}
+
+.card p {
+    color: #666;
+    margin-bottom: 1rem;
+}
+
+.price {
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: #2d8B5c;
+    margin: 1rem 0;
+}
+
+.add-btn {
+    padding: 0.8rem 2rem;
+    background-color: #2d8B5c;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: 0.3s;
+}
+
+.add-btn:hover {
+    background-color: #1a5c3a;
+    transform: scale(1.05);
+}
+
+article#about {
+    padding: 4rem 2rem;
+    background: linear-gradient(135deg, #e8f5e9 0%, #c8e6c9 100%);
+}
+
+article h2 {
+    font-size: 2.5rem;
+    text-align: center;
+    color: #1a5c3a;
+    margin-bottom: 2rem;
+}
+
+.info-section {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.info-content {
+    background: white;
+    padding: 2rem;
+    margin-bottom: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.info-content h3 {
+    color: #2d8B5c;
+    margin-bottom: 1rem;
+    font-size: 1.5rem;
+}
+
+
+
+
+.special-offers {
+    padding: 4rem 2rem;
+    background-color: #f9f9f9;
+    text-align: center;
+}
+
+.special-offers h2 {
+    font-size: 2.5rem;
+    margin-bottom: 3rem;
+    color: #1a5c3a;
+}
+
+.bigplans {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.plan {
+    background: white;
+    padding: 2.5rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    border-top: 5px solid #2d8B5c;
+    transition: 0.3s;
+}
+
+.plan:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 25px rgba(26, 92, 58, 0.2);
+}
+
+.plan h3 {
+    color: #1a5c3a;
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+}
+
+.offer-price {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #ffd700;
+    margin: 1rem 0;
+}
+
+.plan ul {
+    list-style: none;
+    text-align: left;
+    margin: 1.5rem 0;
+    padding: 0;
+}
+
+.plan li {
+    padding: 0.5rem 0;
+    color: #666;
+    border-bottom: 1px solid #eee;
+}
+
+.plan li:last-child {
+    border-bottom: none;
+}
+
+
+
+
+
+
+
+.order-btn {
+    padding: 1rem 2rem;
+    background-color: #ffd700;
+    color: #1a5c3a;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: bold;
+    transition: 0.3s;
+    width: 100%;
+    margin-top: 1rem;
+}
+
+.order-btn:hover {
+    background-color: #ffed4e;
+    transform: scale(1.02);
+}
+
+
+footer {
+    background: linear-gradient(135deg, #1a5c3a 0%, #2d8B5c 100%);
+    color: white;
+    padding: 3rem 2rem;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+}
+
+.footer-section h3 {
+    color: #ffd700;
+    margin-bottom: 1rem;
+    font-size: 1.3rem;
+}
+
+.footer-section p {
+    margin-bottom: 0.5rem;
+    line-height: 1.8;
+    opacity: 0.9;
+}
+.vip{
+    background: linear-gradient(135deg, #0d3b66 0%, #1a5c3a 100%);
+    color: white;
+    padding: 3rem 2rem;
+    text-align: center;
+}
+
+.footer-section a {
+    color: #fff;
+    text-decoration: none;
+    transition: 0.3s;
+    display: inline-block;
+    margin-bottom: 0.5rem;
+}
+
+.footer-section a:hover {
+    color: #ffd700;
+    transform: translateX(5px);
+}
+
+
+
+
+
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        padding: 1rem;
+    }
+
+    .logo-link {
+        font-size: 1.5rem;
+    }
+
+    .menu {
+        gap: 1rem;
+        justify-content: center;
+        width: 100%;
+    }
+
+    header {
+        height: auto;
+        padding: 2rem 1rem;
+    }
+
+    header h1 {
+        font-size: 2rem;
+    }
+
+    header p {
+        font-size: 1.1rem;
+    }
+
+    section#products {
+        padding: 2rem 1rem;
+    }
+
+    section#products h2 {
+        font-size: 1.8rem;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+
+    article#about {
+        padding: 2rem 1rem;
+    }
+
+    article h2 {
+        font-size: 1.8rem;
+    }
+
+    .bigplans {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+
+    .plan {
+        padding: 1.5rem;
+    }
+
+    footer {
+        grid-template-columns: 1fr;
+        padding: 2rem 1rem;
+    }
+
+    .special-offers {
+        padding: 2rem 1rem;
+    }
+
+    .special-offers h2 {
+        font-size: 1.8rem;
+    }
+}
